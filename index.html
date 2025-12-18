@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>
+            JS BASICS 
+        </title>
+    </head>
+    <body>
+        <script>
+            console.log(typeof 1);
+            console.log(a);  //result in undefined as it does initialization with undefined 
+            var a = 19;
+            console.log(a);
+
+            //const 
+            //console.log(b); //reference error because initialization takes place in terms on naming only   //after error js cannot go to next line as it goes line by line 
+            const b = 10;
+            
+            console.log(b);
+
+
+
+            //function complete hoisting 
+            sayHi();
+            function sayHi()
+            {
+console.log("Hi");
+            }
+
+
+
+            //now for arrow function 
+            //also understand what is the use of arrow function 
+          //  sayYS(); //error because var is involved in syntax Uncaught TypeError: sayYS is not a function
+
+            var sayYS = function() { console.log("this is my arrow function ");}
+            sayYS();
+
+
+            //var vs let in blocks
+            if(true)
+            {
+                var x = 1;
+                let y = 2;
+                const z = 3;
+
+
+            }
+            console.log(x); //global / function based scoping 
+           // console.log(y); error  because of block based scoping
+           // console.log(z); error block based scoping
+
+        </script>
+    </body>
+</html>
